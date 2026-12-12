@@ -27,11 +27,45 @@ header {
     padding: 15px 40px;
     background-color: #E9E1D5;
 } 
+
+.live-date {
+    background-color: #f5efe6;
+    color: #a28167;
+    width: fit-content;
+    padding: 15px;
+    margin: 25px auto;
+    border-radius: 6px;
+    text-align: center;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08);
+    transition: 0.3s ease;
+}
+
+.live-date:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.12);
+}
+
+.live-date p {
+    margin: 10px;
+    font-size: 14px;
+}
+
+#live-date {
+    font-size: 20px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
 .hero {
+
     width: 100%;
-    padding: 100px 20px;
+    padding: 50px 20px;
     text-align: center;
     background-color: #dbd3c6;
+}
+
+.hero {
+    animation: fadeIn 1s ease;
 }
 .explore-btn {
     display: inline-flex;
@@ -181,7 +215,6 @@ header {
 
 
 /* Books Section */
-
 .books {
      padding: 60px;
      margin-top: 5px;
@@ -288,13 +321,14 @@ details li a:hover {
     color: #34483F;
     line-height: 1.5;
 }
-
-/* Hover Effect */
-
 .book-card:hover {
     transform: translateY(-8px);
     box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
 }
+
+/* Hover Effect */
+
+
   /* Main Content */
 
         .container {
@@ -514,3 +548,15 @@ details li a:hover {
   background: #5a3e2b;
 }
         html { scroll-behavior: smooth; }
+
+        @keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

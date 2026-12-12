@@ -40,27 +40,39 @@
 
     </header>
          
-        <div class="login"> 
-            <h1> Login </h1> 
-             <label  for="email" >Email</label><br>
-             <input type="email"
-                    class="email"
-                    placeholder="email" 
-                    name="email" required> <br>
+       
+<div class="login">
 
-             <label for="username">Username</label><br>
-             <input type="text" 
-                    class="user "
-                    placeholder="username"
-                    name="username" required> <br>
+    <h1>Login</h1>
 
-             <label for="password">Password</label><br>
-             <input type="password" 
-                    class="pass"
-                    placeholder="password" 
-                    name="password" required><br><br>
-                    
-                <button type="submit" class="btn">Login</button>
+    <form action="login.php" method="POST">
+
+        
+
+        <label for="username">Username</label>
+        <input type="text"
+               id="username"
+               class="user"
+               placeholder="Username"
+               name="username"
+               required>
+
+        <label for="password">Password</label>
+        <input type="password"
+               id="password"
+               class="pass"
+               placeholder="Password"
+               name="password"
+               required>
+
+        <button type="submit" class="btn">Login</button>
+
+        <p>Don't have an account? <a href="register.html">sign in</a></p>
+
+    </form>
+
+</div>
+
 
         </div>
     </body>

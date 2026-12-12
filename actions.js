@@ -1,5 +1,13 @@
  
+// home page 
 
+const today = new Date();
+
+const dateElement = document.getElementById("live-date");
+
+if (dateElement) {
+    dateElement.textContent = today.toLocaleDateString("en-GB");
+}
 // Books Data
 
 const books = [
@@ -9,7 +17,7 @@ const books = [
         title: "Dracula",
         author: "Bram Stoker",
         year: 1897,
-      
+       
         category: "Horror",
         image: "dracula.jpeg"
     },
@@ -18,7 +26,7 @@ const books = [
         title: "Frankenstein",
         author: "Mary Shelley",
         year: 1818,
-       
+        
         category: "Horror",
         image: "Frankenstein.jpeg"
     },
