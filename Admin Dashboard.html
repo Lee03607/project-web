@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard</title>
+     <link href="style.css" rel="stylesheet" type="text/css">
+</head>
+<body>
+   <header>
+
+    <div class="brand">
+
+        <img src="book logo.jpg"
+             alt="Lib Papyrus Logo">
+
+        <h2>Lib Papyrus</h2>
+
+    </div>
+        <nav class="nv">
+
+
+            <ul>
+            <ul>
+                <li><a href="Home page.html">HOME</a></li>
+                <li><a href="books.html">BOOKS</a></li>
+                <li><a href="login.html">LOGIN</a></li>
+                <div class="search-box">
+                <input type="text" placeholder="Search for book..">
+                <button type="button">Search</button>
+              </div>
+                <li><a href="my account.html">MY LIBRARY</a></li>
+                <li><a href="Admin Dashboard.html">ADMIN DASHBOARD</a></li>
+            </ul>
+           
+
+        </nav>
+
+    </header>
+
+      <!-- Main Content -->
+
+    <div class="container">
+
+        <div class="welcome">
+            <h2>Welcome, Admin!</h2>
+            <p>Manage your library from one place.</p>
+        </div>
+
+        <!-- Statistics -->
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>Total Books</h3>
+                <p>11</p>
+            </div>
+
+            <div class="card">
+                <h3>Total Users</h3>
+                <p>2</p>
+            </div>
+
+            <div class="card">
+                <h3>Total Orders</h3>
+                <p>0</p>
+            </div>
+
+            <div class="card">
+                <h3>Revenue</h3>
+                <p>$0</p>
+            </div>
+
+        </div>
+
+        <!-- Books Management -->
+
+        <div class="section">
+
+            <h2>Manage Books</h2>
+
+            <button class="add-button">
+                + Add New Book
+            </button>
+
+            <table>
+
+                <tr>
+                    <th>Book ID</th>
+                    <th>Book Name</th>
+                    <th>Author</th>
+                    <th>Price</th>
+                    <th>Status</th>
+                    <th>Action</th>
+                </tr>
+
+                <tr>
+                    <td>101</td>
+                    <td>The September House</td>
+                    <td>Carissa Orlando</td>
+                    <td>$15</td>
+                    <td class="available">Available</td>
+                    <td>
+                        <button class="delete-button">
+                            Delete
+                        </button>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>102</td>
+                    <td>The Last Kingdom</td>
+                    <td>Bernard Cornwell</td>
+                    <td>$20</td>
+                    <td class="available">Available</td>
+                    <td>
+                        <button class="delete-button">
+                            Delete
+                        </button>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>103</td>
+                    <td>City of Nightmares</td>
+                    <td>Rebecca Schaeffer</td>
+                    <td>$18</td>
+                    <td class="available">Available</td>
+                    <td>
+                        <button class="delete-button">
+                            Delete
+                        </button>
+                    </td>
+                </tr>
+
+            </table>
+
+        </div>
+
+        <!-- Orders -->
+
+        <div class="section">
+
+            <h2>Recent Orders</h2>
+
+            <table>
+
+                <tr>
+                    <th>Order ID</th>
+                    <th>Customer</th>
+                    <th>Date</th>
+                    <th>Total</th>
+                    <th>Status</th>
+                </tr>
+
+                <tr>
+                    <td>1001</td>
+                    <td>Ahmed</td>
+                    <td>10/12/2026</td>
+                    <td>$30</td>
+                    <td class="available">Completed</td>
+                </tr>
+
+                <tr>
+                    <td>1002</td>
+                    <td>Sarah</td>
+                    <td>09/12/2026</td>
+                    <td>$45</td>
+                    <td class="pending">Pending</td>
+                </tr>
+
+            </table>
+
+        </div>
+
+    </div>
+
+    <!-- Footer -->
+
+    <div class="footer">
+        <p>Lib Papyrus © 2026 - All Rights Reserved</p>
+    </div>
+</body>
+</html>
